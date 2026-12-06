@@ -41,10 +41,6 @@ Public, peer-citable, and not for sale — [nuvnext.com/tesis](https://nuvnext.c
 
 Both deposited on Zenodo under CC-BY-4.0, versioned, with the page as the canonical source.
 
-## Stack
-
-TypeScript · Python · FastAPI · PostgreSQL / PostGIS / TimescaleDB · Redis · NATS · Supabase
-
 ---
 
 Most of my production work is private — it runs inside client operations,
