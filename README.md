@@ -8,8 +8,6 @@ pays for — into one model that understands the operation, anticipates how it
 will move, and proposes the decision before it happens. A human signs.
 The system executes, and everything is logged.
 
-Not a CRM. Not an ERP. Not automation for its own sake.
-
 ## What we do at Nuvnext
 
 - **The live model** — the operating layer a company actually runs on:
