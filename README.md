@@ -29,7 +29,7 @@ memory (constitution, active context, decisions log, changelog), clean
 architecture, versioned history and branches, and adversarial review before
 anything lands.
 
-Anthropic certified — and working well past the credential: my goal is real
+Frontier LLM  & AI Partner Certified — and working well past the credential: my goal is real
 engineering judgement of my own, not just operating agents well.
 
 ## Research
